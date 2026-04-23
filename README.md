@@ -39,6 +39,6 @@ A full-stack dynamic To-Do List application built with **Flask**, **HTML5**, **C
 
 ## 👤 Author
 
-**Naman**
+**Bhavishya Sain**
 B.Tech CSE | SOET
 Assignment 4 — Ms. Mansi Kajal, Asst. Professor
